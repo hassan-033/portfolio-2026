@@ -1,10 +1,10 @@
 import { motion } from 'framer-motion';
-import { experience } from '../data/portfolioData';
+import { experience } from '../data/experienceData';
 import SectionHeader from './SectionHeader';
 
 const ExperienceSection = () => (
   <section className="px-6 py-16">
-    <SectionHeader eyebrow="Journey" title="Experience Timeline" subtitle="A focused path through AI engineering, client delivery, and data science rigor." />
+    <SectionHeader eyebrow="Journey" title="Experience Timeline" subtitle="Recent milestones across AI engineering, leadership, and data science." />
     <div className="mx-auto max-w-4xl">
       {experience.map((item, index) => (
         <motion.div

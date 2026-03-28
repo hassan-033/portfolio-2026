@@ -1,10 +1,11 @@
+import { ReactElement } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { BrainCircuit, Code2, FlaskConical } from 'lucide-react';
 import SectionHeader from './SectionHeader';
 import { useProjects } from '../hooks/useProjects';
 import { ProjectCategory } from '../types';
 
-const filters: { label: string; value: ProjectCategory; icon: JSX.Element }[] = [
+const filters: { label: string; value: ProjectCategory; icon: ReactElement }[] = [
   { label: 'All', value: 'all', icon: <Code2 size={15} /> },
   { label: 'AI / ML', value: 'ai', icon: <BrainCircuit size={15} /> },
   { label: 'Computational Physics', value: 'physics', icon: <FlaskConical size={15} /> },

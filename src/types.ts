@@ -22,3 +22,21 @@ export interface ChatMessage {
   content: string;
   timestamp: string;
 }
+
+export interface NavItem {
+  id: string;
+  label: string;
+}
+
+export interface ContactFormState {
+  name: string;
+  email: string;
+  message: string;
+}
+
+export interface ContactLink {
+  id: string;
+  label: string;
+  value: string;
+  href: string;
+}

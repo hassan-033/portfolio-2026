@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { projects } from '../data/portfolioData';
+import { projects } from '../data/projectsData';
 import { Project, ProjectCategory } from '../types';
 
 interface UseProjectsResult {
@@ -16,9 +16,5 @@ export const useProjects = (): UseProjectsResult => {
     return projects.filter((project) => project.category === activeCategory);
   }, [activeCategory]);
 
-  return {
-    activeCategory,
-    filteredProjects,
-    setCategory: setActiveCategory,
-  };
+  return { activeCategory, filteredProjects, setCategory: setActiveCategory };
 };
